@@ -1,0 +1,17 @@
+{
+  "name": "Kontrol HP & Kartu SIM",
+  "short_name": "Kontrol HP",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#060913",
+  "theme_color": "#060913",
+  "description": "Hitung mundur operasional 6 HP dan pemantauan masa aktif 7 kartu SIM (4 Telkomsel & 3 XL).",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
