@@ -541,31 +541,31 @@
   <script>
     const STORAGE_KEY = 'kontrol_operasional_hp_sim_v1';
     const PULSA_NOMINAL = 5000;
-    const PULSA_EXTEND_DAYS = 30;
+    const PULSA_EXTEND_DAYS = 7;
 
     const DEFAULT_DURATIONS = {
-      Pe: 1,
-      R: 3,
-      Rd: 3,
-      RF: 3,
-      Rr: 3,
-      H: 8,
-      P: 24,
-      A: 24,
-      S: 24,
-      O: 24,
-      B: 24,
-      N: 24,
-      St: 24
+      Peria: 1,
+      Robox: 3,
+      Robox_Duck: 3,
+      Robox_Fit: 3,
+      Robox_Rilex: 3,
+      Hirehill: 8,
+      Pi: 24,
+      Azcoiner: 24,
+      Sidra: 24,
+      OpinCur: 24,
+      Bee: 24,
+      NU: 24,
+      Star: 24
     };
 
     const PHONE_CONFIG = [
-      { id: 'kucing', name: 'Kucing', apps: ['P', 'A', 'S', 'O'] },
-      { id: 'bebek', name: 'Bebek', apps: ['P', 'B', 'S'] },
-      { id: 'kelinci', name: 'Kelinci', apps: ['P', 'B', 'S'] },
-      { id: 'wedos', name: 'Wedos', apps: ['H', 'Pe', 'P', 'N', 'St', 'R', 'Rd', 'RF', 'Rr'] },
-      { id: 'sapi', name: 'Sapi', apps: ['R', 'Rd', 'Rf', 'P'] },
-      { id: 'kebo', name: 'Kebo', apps: ['R', 'P'] }
+      { id: 'oppo 58', name: 'Oppo 58', apps: ['Pi', 'Azcoiner', 'Sidra', 'Opincur'] },
+      { id: 'oppo 56', name: 'Oppo 56', apps: ['Pi', 'Bee', 'Sidra'] },
+      { id: 'redmi 9c', name: 'Redmi 9c', apps: ['Pi', 'Bee', 'Sidra'] },
+      { id: 'realmi', name: 'Realmi', apps: ['Hirehill', 'Peria', 'Pi', 'NU', 'Star', 'Robox', 'Robox duck', 'Robok fit', 'Robok rilex'] },
+      { id: 'oppo F9', name: 'Oppo F9', apps: ['Robox', 'Robox duck', 'Robok fit', 'Pi'] },
+      { id: 'redmi 6a', name: 'Redmi 6a', apps: ['Robox', 'Pi'] }
     ];
 
     function isoPlusDays(days) {
@@ -575,13 +575,13 @@
 
     function createDefaultSims() {
       return [
-        { id: 'sim-1', label: 'Telkomsel #1', provider: 'Telkomsel', number: '0812-0000-0001', expiryDate: isoPlusDays(18), topupCount: 0, lastTopup: '-' },
-        { id: 'sim-2', label: 'Telkomsel #2', provider: 'Telkomsel', number: '0813-0000-0002', expiryDate: isoPlusDays(12), topupCount: 0, lastTopup: '-' },
-        { id: 'sim-3', label: 'Telkomsel #3', provider: 'Telkomsel', number: '0821-0000-0003', expiryDate: isoPlusDays(6), topupCount: 0, lastTopup: '-' },
-        { id: 'sim-4', label: 'Telkomsel #4', provider: 'Telkomsel', number: '0852-0000-0004', expiryDate: isoPlusDays(25), topupCount: 0, lastTopup: '-' },
-        { id: 'sim-5', label: 'XL #1', provider: 'XL', number: '0817-0000-0005', expiryDate: isoPlusDays(15), topupCount: 0, lastTopup: '-' },
-        { id: 'sim-6', label: 'XL #2', provider: 'XL', number: '0818-0000-0006', expiryDate: isoPlusDays(4), topupCount: 0, lastTopup: '-' },
-        { id: 'sim-7', label: 'XL #3', provider: 'XL', number: '0859-0000-0007', expiryDate: isoPlusDays(21), topupCount: 0, lastTopup: '-' }
+        { id: 'sim-1', label: 'Telkomsel #1', provider: 'Telkomsel', number: '0813-2967-9902', expiryDate: isoPlusDays(18), topupCount: 0, lastTopup: '-' },
+        { id: 'sim-2', label: 'Telkomsel #2', provider: 'Telkomsel', number: '0852-0112-3042', expiryDate: isoPlusDays(12), topupCount: 0, lastTopup: '-' },
+        { id: 'sim-3', label: 'Telkomsel #3', provider: 'Telkomsel', number: '0822-2571-5387', expiryDate: isoPlusDays(6), topupCount: 0, lastTopup: '-' },
+        { id: 'sim-4', label: 'Telkomsel #4', provider: 'Telkomsel', number: '0812-2781-5102', expiryDate: isoPlusDays(25), topupCount: 0, lastTopup: '-' },
+        { id: 'sim-5', label: 'XL #1', provider: 'XL', number: '0859-5277-1631', expiryDate: isoPlusDays(15), topupCount: 0, lastTopup: '-' },
+        { id: 'sim-6', label: 'XL #2', provider: 'XL', number: '0878-1407-1621', expiryDate: isoPlusDays(4), topupCount: 0, lastTopup: '-' },
+        { id: 'sim-7', label: 'XL #3', provider: 'XL', number: '0877-6627-9138', expiryDate: isoPlusDays(21), topupCount: 0, lastTopup: '-' }
       ];
     }
 
